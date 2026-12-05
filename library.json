@@ -1,0 +1,31 @@
+{
+  "version": 5,
+  "externalEnabled": false,
+  "episodes": [
+    {
+      "id": "custom-mxakksfq-8d9zfs",
+      "kind": "story",
+      "series": "Piku Panda",
+      "categories": [
+        "Moral stories",
+        "Adventure",
+        "Magic & fantasy",
+        "Animal cartoons"
+      ],
+      "title": {
+        "hi": "Piku's Magic Forest"
+      },
+      "theme": "panda",
+      "bg": "#c9d9f4",
+      "symbol": "🌟",
+      "scenes": {
+        "hi": [
+          "पीकू पांडा एक जादुई जंगल में घूमने गया।",
+          "उसे एक चमकता हुआ सितारा मिला।",
+          "पीकू ने सितारे की मदद से खोए हुए खरगोश को घर पहुँचाया।",
+          "दोनों दोस्त बन गए और खुशी-खुशी खेलने लगे।"
+        ]
+      }
+    }
+  ]
+}
